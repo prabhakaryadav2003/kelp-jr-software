@@ -1,0 +1,20 @@
+{
+  "name": "kelp_csv_praser",
+  "version": "1.0.0",
+  "description": "A Node.js API to prase CSV object and store data in PostgreSQL.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.17.1",
+    "pg": "^8.7.1",
+    "dotenv": "^10.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.7"
+  },
+  "author": "Prabhakar Yadav",
+  "license": "MIT"
+}
